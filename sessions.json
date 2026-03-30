@@ -5,16 +5,16 @@
       "data": {
         "cv": {
           "step": "idle",
-          "name": "asd",
-          "profession": "asd",
-          "experience": "wsdxs",
-          "skills": "azxsa",
-          "education": "asdxsza",
-          "languages": "asxds",
+          "name": "asdsa",
+          "profession": "asdfg",
+          "experience": "sdsa",
+          "skills": "dsa",
+          "education": "xsa",
+          "languages": "SDXSA",
           "paid": false,
           "paymentRequested": true
         },
-        "cvMarkdown": "# asd\n**asd**\n\n## Professional Summary\nTez o‘rganuvchan, natijaga yo‘naltirilgan mutaxassis. azxsa sohasida tajribaga ega.\n\n## Ta'lim\nasdxsza\n\n## Ish Tajribasi\nwsdxs\n\n## Ko'nikmalar\n• azxsa\n\n## Tillar\nasxds"
+        "cvMarkdown": "# asdsa\n**asdfg**\n\n## Professional Summary\nTez o‘rganuvchan, natijaga yo‘naltirilgan mutaxassis. dsa sohasida tajribaga ega.\n\n## Ta'lim\nxsa\n\n## Ish Tajribasi\nsdsa\n\n## Ko'nikmalar\n• dsa\n\n## Tillar\nSDXSA"
       }
     }
   ]

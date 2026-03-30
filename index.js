@@ -4,8 +4,15 @@ const LocalSession = require('telegraf-session-local');
 const PDFDocument = require('pdfkit');
 const fs = require('fs');
 const path = require('path');
+const { HttpsProxyAgent } = require('https-proxy-agent');
 
-const bot = new Telegraf(process.env.TELEGRAM_BOT_TOKEN);
+const botOptions = {};
+if (process.env.HTTPS_PROXY || process.env.HTTP_PROXY) {
+  const proxyUrl = process.env.HTTPS_PROXY || process.env.HTTP_PROXY;
+  botOptions.telegram = { agent: new HttpsProxyAgent(proxyUrl) };
+}
+
+const bot = new Telegraf(process.env.TELEGRAM_BOT_TOKEN, botOptions);
 
 bot.use(new LocalSession({ database: 'sessions.json' }).middleware());
 
